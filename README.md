@@ -15,3 +15,5 @@ A simple hospital management system.
 
 ## Developer
 Your Name
+A Hospital Management System for Patient Registration.
+A Hospital Management System for Doctors and Patients.A Hospital Management System for Patient Registration.
