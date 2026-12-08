@@ -21,3 +21,5 @@ A Hospital Management System for Doctors and Patients.
 A Hospital Management System for Patient Registration.
 A Hospital Management System for Doctors and Patients.A Hospital Management System for Patient Registration.
 >>>>>>> feature/conflict
+<h2>Billing Management</h2>
+<p>Manage patient bills and payments.</p>
